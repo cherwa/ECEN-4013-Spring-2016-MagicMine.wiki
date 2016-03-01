@@ -2,6 +2,7 @@
 
 ###Visual
 1st choice; NeoPixel 24 RGB LED Ring - https://www.adafruit.com/products/1586
+
 2nd choice; NeoPixel 60 RGB LED Ring - https://www.adafruit.com/products/1768
 
 |                | Interface Type | Voltage Needed | Current Needed        
