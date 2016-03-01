@@ -1,0 +1,32 @@
+# [Home](https://github.com/cherwa/ECEN-4013-Fall-2015-Mystic-puzzle/wiki)
+
+# Team Documentation
+[Block Diagrams]  
+[Project Gantt Chart]
+[Programming Flow Charts]
+[Project Specifications]  
+[Team Contract]  
+
+
+# Team Members
+### Tyler Sekine
+[Research]
+[Prototyping]
+### Rahul Chidurala
+[Research]
+[Prototyping]
+### Matthew Atkins
+[Research]
+[Prototyping]
+### Rob Mcgilvrey
+[Research]
+[Prototyping]
+### Mark Hudnall
+[Research]
+[Prototyping]
+
+# Integration
+[Integration I]
+[Integration II]
+
+
