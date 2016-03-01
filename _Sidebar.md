@@ -2,9 +2,13 @@
 
 # Team Documentation
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Block-Diagrams)
+
 [Project Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Gantt-Chart)
+
 [Programming Flow Charts]
+
 [Project Specifications]  
+
 [Team Contract]  
 
 
