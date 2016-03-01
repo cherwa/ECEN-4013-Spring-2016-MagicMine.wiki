@@ -2,10 +2,15 @@
 
 # Team Documentation
 [Block Diagrams]  
+
 [Project Gantt Chart]
+
 [Programming Flow Charts]
+
 [Project Specifications]  
+
 [Team Contract]  
+
 
 
 # Team Members
