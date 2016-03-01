@@ -4,7 +4,7 @@
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Block-Diagrams)    
 [Project Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Gantt-Chart)    
 [Programming Flow Charts](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Program-Flowchart)    
-[Project Specifications]      
+[Project Specifications](http://ecen4013.okstate.edu/docs/project2/sp2016/MagicMine.pdf)      
 [Team Contract]      
 
 
