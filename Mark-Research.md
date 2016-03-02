@@ -13,3 +13,7 @@ For our inductive charging transmission circuit, I compared three different type
 # Charger Receiver
 ![(Block)](http://i68.tinypic.com/1zps785.jpg)            
 For our inductive charging receiver circuit, I compared three different inductive reception coils. Each model has a regulating board that holds the voltage and current to a near constant. Two of the devices use wire termination while one uses Micro USB termination. Upon comparing the three, the USB receiver has the highest current rates, as well as being the most simple to connect to the charging circuit (2). Therefore, my first choice is Universal Qi Wireless Charging Module - 60mm Forward MicroUSB. My second choice is IWAS4832ECEB220J50. It has a higher output voltage, near to what the battery will charge at and has built in shielding.
+
+# Regulator
+![(Block)](http://i65.tinypic.com/20fombn.jpg)          
+For regulators, I have compared 3 buck boost and 1 buck regulator (1). Important design considerations for the regulators output current, mount types, and efficiency. The first option eliminated was MIC2172/3172 due to the lower max current, which may not be enough to power the mine. SC2440TETRT is eliminated next because it appears that we will only need a 5.0V rail. However, if we do opt for a 3.3V rail as well, the regulator circuit can be copied and the values can be adjusted to fit that need. I choose the MC34063A because it meets current requirements, use a buck boost configuration instead of just a buck, and has through hole as well as surface mount packages.
