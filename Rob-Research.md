@@ -15,4 +15,4 @@ We will be selecting the RN-42 for the mine with RN-41 as the backup.  This is b
 
 # Bluetooth 4.0
 ![(Block)](http://i63.tinypic.com/11ajtao.jpg)
-For the remote, the selection is RN-4020 for its cost and power consumption, with RN-42 Bluetooth 2.0 as the backup for the reliablility and reputation of 2.0.
+For the remote, the selection is RN-4020 for its cost and power consumption, with RN-42 Bluetooth 2.0 as the backup for the reliability and reputation of 2.0.
