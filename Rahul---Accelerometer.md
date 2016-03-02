@@ -1,0 +1,7 @@
+# Accelerometer
+(http://tinypic.com/r/11sf6yx/9)
+Has a Digital Motion Processor (DMP) which processes the data from the sensors.
+This offloads the computational power and timing requirements needed for processing
+the data on the microcontroller. The DMP processes this data and stores it in its
+register or in a FIFO waiting to be read. It can also generate an interrupt using the
+MPU's (the entire accelerometer chip) pin. Source: Page 25 of datasheet. Uses I2C.
