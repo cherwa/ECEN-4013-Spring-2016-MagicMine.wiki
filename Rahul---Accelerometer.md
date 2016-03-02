@@ -14,3 +14,4 @@ MPU's (the entire accelerometer chip) pin. Source: Page 25 of datasheet. Uses I2
 
 # IR Receiver
 ![(Block)](http://i66.tinypic.com/2djqeiq.jpg)
+![(Block)](http://i68.tinypic.com/fteszb.png)
