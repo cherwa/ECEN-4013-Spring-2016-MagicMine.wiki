@@ -7,5 +7,7 @@ the data on the microcontroller. The DMP processes this data and stores it in it
 register or in a FIFO waiting to be read. It can also generate an interrupt using the
 MPU's (the entire accelerometer chip) pin. Source: Page 25 of datasheet. Uses I2C.
 
+
+# IR Transmitter
 ![(Block)](http://i64.tinypic.com/25s7uj6.jpg)
 ![(Block)](http://i64.tinypic.com/11tprhk.png)
