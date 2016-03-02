@@ -7,7 +7,9 @@ For specific mine batteries five batteries were compared: two TENERGY batteries,
 For specific remote batteries, I compared 3 different batteries. The main unit of measurement among these batteries was mAH. Based on the information from my group, I calculated that our remote would need around 300mAH/H, which would mean a 600mAH battery should suffice. Adding a safety factor of 50% gives us around 900mAH which is closest to PRT-00339. The 600mAH option might work but should be saved for backup.
 
 # Charger Transmitter
-![(Block)](http://i64.tinypic.com/ibf3sy.jpg)
+![(Block)](http://i64.tinypic.com/ibf3sy.jpg)          
+For our inductive charging transmission circuit, I compared three different types inductive coils in different housings and types. Two of the options were QI standard and the third was simply a set of metal coils. Two of the options were components while another of the options was pre build completely. Upon comparing the efficiency and power output of the QI chargers against the non-QI chargers, I have determined that we will want a QI charger (1). This eliminates the Inductive Charge Set. Comparing the 50% efficiency charge range between the pre-built and the component, it would seem the component would have a 25% larger charge range. Due to this, I would recommend the Universal Qi Wireless. 
 
 # Charger Receiver
-![(Block)](http://i68.tinypic.com/1zps785.jpg)
+![(Block)](http://i68.tinypic.com/1zps785.jpg)            
+For our inductive charging receiver circuit, I compared three different inductive reception coils. Each model has a regulating board that holds the voltage and current to a near constant. Two of the devices use wire termination while one uses Micro USB termination. Upon comparing the three, the USB receiver has the highest current rates, as well as being the most simple to connect to the charging circuit (2). Therefore, my first choice is Universal Qi Wireless Charging Module - 60mm Forward MicroUSB. My second choice is IWAS4832ECEB220J50. It has a higher output voltage, near to what the battery will charge at and has built in shielding.
