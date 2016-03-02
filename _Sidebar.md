@@ -5,7 +5,7 @@
 [Project Gantt Chart](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Gantt-Chart)    
 [Programming Flow Charts](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Program-Flowchart)    
 [Project Specifications](http://ecen4013.okstate.edu/docs/project2/sp2016/MagicMine.pdf)      
-[Team Contract](<blockquote class="imgur-embed-pub" lang="en" data-id="WOoNbkD"><a href="//imgur.com/WOoNbkD">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)      
+[Team Contract](http://imgur.com/WOoNbkD)      
 
 
 
