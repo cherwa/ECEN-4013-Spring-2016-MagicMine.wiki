@@ -1,4 +1,4 @@
-# [Home]
+# [Home](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki)
 
 # Team Documentation
 [Block Diagrams](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Block-Diagrams)    
