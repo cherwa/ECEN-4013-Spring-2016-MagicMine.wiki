@@ -8,3 +8,4 @@ register or in a FIFO waiting to be read. It can also generate an interrupt usin
 MPU's (the entire accelerometer chip) pin. Source: Page 25 of datasheet. Uses I2C.
 
 ![(Block)](http://i64.tinypic.com/25s7uj6.jpg)
+![(Block)](http://i64.tinypic.com/11tprhk.png)
