@@ -8,3 +8,6 @@ For specific remote batteries, I compared 3 different batteries. The main unit o
 
 # Charger Transmitter
 ![(Block)](http://i64.tinypic.com/ibf3sy.jpg)
+
+# Charger Receiver
+![(Block)](http://i68.tinypic.com/1zps785.jpg)
