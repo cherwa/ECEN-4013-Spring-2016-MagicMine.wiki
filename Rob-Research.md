@@ -8,3 +8,6 @@
 ![(Block)](http://i64.tinypic.com/23ucyvk.jpg)
 
 ![(Block)](http://i64.tinypic.com/2rnetmo.jpg)
+
+# Bluetooth 2.0
+![(Block)](http://i67.tinypic.com/10ejwhw.jpg)
