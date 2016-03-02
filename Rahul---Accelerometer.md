@@ -1,5 +1,5 @@
 # Accelerometer
-![(Block)](http://i63.tinypic.com/11sf6yx.jpg)
+![(Block)](http://i64.tinypic.com/2w5ssqe.jpg)
 
 Has a Digital Motion Processor (DMP) which processes the data from the sensors.
 This offloads the computational power and timing requirements needed for processing
