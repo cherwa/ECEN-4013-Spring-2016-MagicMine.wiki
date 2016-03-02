@@ -1,5 +1,5 @@
 # Mine Battery
-![(Block)](http://i67.tinypic.com/1676m13.jpg)              
+![(Block)](http://i65.tinypic.com/4hysxx.jpg)              
 For specific mine batteries five batteries were compared: two TENERGY batteries, two ULTRALIFE batteries, and a Kingmaker. The Kingmaker was quickly eliminated due to its lack of a protection circuit. Based on power requirements from the team, we should be able to use the smaller two batteries of the TENERGY and ULTRALIFE series, eliminating options with over 3AH of power (4). After reviewing both the TENERGY and ULTRALIFE batteries, that they are similar enough in composition that I cannot justify the 200% increase for the ULTRALIFE. Therefore, the 7.4V 2.2AH TENERGY battery is my first choice.  However, upon further comparison against a 3.7V version, I have included this battery as my second option at 3.7V
 
 # Remote Battery
