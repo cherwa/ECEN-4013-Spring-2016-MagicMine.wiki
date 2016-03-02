@@ -14,7 +14,7 @@
 [Research] (https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Tyler---Research)             
 [Prototyping]        
 ### Rahul Chidurala
-[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Accelerometer)            
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Research)            
 [Prototyping]
 ### Matthew Atkins
 [Research]             
