@@ -20,7 +20,7 @@
 [Research]             
 [Prototyping]
 ### Rob Mcgilvrey
-[Research]                
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rob-Research)                
 [Prototyping]
 ### Mark Hudnall
 [Research]             
