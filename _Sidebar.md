@@ -17,7 +17,7 @@
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Research)            
 [Prototyping]
 ### Matthew Atkins
-[Research]             
+[Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Matthew-Research)             
 [Prototyping]
 ### Rob Mcgilvrey
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rob-Research)                
