@@ -29,4 +29,6 @@ and has adequate programable memory. The fallback for this unit is the 18F26K22 
 identical to the unit used in the mine and more than meets the requirements.
 
 # Buttons
+The buttons for the remote were selected so as to be both informative and aesthetically
+pleasing.             
 ![(Block)](http://i65.tinypic.com/onxhg.jpg)
