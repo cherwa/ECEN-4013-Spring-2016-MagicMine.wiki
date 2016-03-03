@@ -27,3 +27,6 @@ power consumption. Of the units examined, the following were chosen as possible 
 The PIC16F1579 has a lower power requirement, provides the necessary peripheral interfaces
 and has adequate programable memory. The fallback for this unit is the 18F26K22 as it is
 identical to the unit used in the mine and more than meets the requirements.
+
+# Buttons
+![(Block)](http://i65.tinypic.com/onxhg.jpg)
