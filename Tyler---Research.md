@@ -7,8 +7,8 @@
 
 |                | Interface Type | Voltage Needed | Current Needed        
 | -------------  | -------------  | -------------- | ------------   | 
-| 1st Choice     | 1-Wire UART    | 5V             | 18mA           |
-| 2nd Choice     | 1-Wire UART    | 5V             | 18mA           |
+| 1st Choice     | 1-Wire SPI    | 5V             | 18mA           |
+| 2nd Choice     | 1-Wire SPI    | 5V             | 18mA           |
 
 
 The first choice was chosen because its size matches the size of the landmine better. It is also a significantly cheaper option
