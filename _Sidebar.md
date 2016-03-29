@@ -12,7 +12,7 @@
 # Team Members
 ### Tyler Sekine
 [Research] (https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Tyler---Research)             
-[Prototyping] 
+[Prototyping] (https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Tyler-Prototyping)
         
 ### Rahul Chidurala
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Research)            
