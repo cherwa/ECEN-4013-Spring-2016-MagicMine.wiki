@@ -14,7 +14,8 @@ When a player arms the device, they will set the activation mode, and the spell 
 
 
 ### **Current Block Diagram**
-![(Block)](http://i63.tinypic.com/2e53bbb.jpg)
+![(Block)](http://i67.tinypic.com/2dlskmh.png)
+
 
 
 
