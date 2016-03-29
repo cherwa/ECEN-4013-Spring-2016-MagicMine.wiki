@@ -12,19 +12,23 @@
 # Team Members
 ### Tyler Sekine
 [Research] (https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Tyler---Research)             
-[Prototyping]        
+[Prototyping] 
+        
 ### Rahul Chidurala
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Research)            
 [Prototyping]
+
 ### Matthew Atkins
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Matthew-Research)             
 [Prototyping]
+
 ### Rob Mcgilvrey
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rob-Research)                
 [Prototyping]
+
 ### Mark Hudnall
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Research)             
-[Prototyping]
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Prototyping/_edit)
 
 # Integration
 [Integration I]                
