@@ -2,6 +2,6 @@
 
 
 # 3.3V and 5V Regulator
-[(!Block)](http://i67.tinypic.com/2a63052.png)
+![(Block)](http://i67.tinypic.com/2a63052.png)
 
 # Casing
