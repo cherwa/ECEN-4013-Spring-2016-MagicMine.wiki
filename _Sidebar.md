@@ -28,7 +28,7 @@
 
 ### Mark Hudnall
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Research)             
-[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Prototyping/_edit)
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Prototyping)
 
 # Integration
 [Integration I]                
