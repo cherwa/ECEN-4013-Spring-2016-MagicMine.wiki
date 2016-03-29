@@ -16,7 +16,7 @@
         
 ### Rahul Chidurala
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul---Research)            
-[Prototyping]
+[Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Rahul-Prototyping)
 
 ### Matthew Atkins
 [Research](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Matthew-Research)             
