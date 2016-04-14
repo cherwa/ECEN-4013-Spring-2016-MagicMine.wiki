@@ -18,4 +18,5 @@ PCB Design for Audio
 ![(Block)](http://i67.tinypic.com/5v3a02.jpg)
 Breakout board for Audio SD Card attached to PCB
 ![(Block)](http://i68.tinypic.com/23wrv5e.jpg)
-Speaker
+Speaker - AS0400PO
+![(Block)](http://i66.tinypic.com/dbr69u.jpg)
