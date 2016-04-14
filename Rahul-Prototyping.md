@@ -7,5 +7,6 @@ PCB Design for IR Transmitters
 PCB Design for IR Receivers
 
 # Accelerometer 
-![(Block)]()
+![(Block)](http://i67.tinypic.com/33esrjc.jpg)
 PCB Design for Accelerometer
+
