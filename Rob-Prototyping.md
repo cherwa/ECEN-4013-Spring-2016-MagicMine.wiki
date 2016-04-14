@@ -1,8 +1,8 @@
 # Bluetooth 2.0
-![(Block)](http://i65.tinypic.com/2zzjinc.png)
+![(Block)](http://i65.tinypic.com/2zzjinc.png)   
 PCB Design for Bluetooth 2.0
 
-![(Block)](http://i65.tinypic.com/5js21d.jpg)
+![(Block)](http://i65.tinypic.com/5js21d.jpg)   
 Bluetooth 2.0 mounted to PCB
 
 # Bluetooth 4.0
