@@ -8,5 +8,5 @@ PCB Design for IR Receivers
 
 # Accelerometer 
 ![(Block)](http://i67.tinypic.com/33esrjc.jpg)
-PCB Design for Accelerometer
+Accelerometer Board with labeled pins
 
