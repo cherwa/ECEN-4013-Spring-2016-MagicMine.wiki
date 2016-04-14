@@ -9,7 +9,14 @@ Full PCB Land Mine Board Layout for Integration 1
 Full PCB Remote Board Layout for Integration 1
 
 # Mine LED Ring
-PCB Layout for LED Ring
+![(Block)](http://i63.tinypic.com/34gxd83.jpg)
+Displaying Green 
+
+![(Block)](http://i63.tinypic.com/2lt1v9t.jpg)
+Displaying Red
+
+![(Block)](http://i63.tinypic.com/2wd7bch.jpg)
+Displaying various strengths of Blue
 
 # Remote LED
 PCB Layout for LED's on the Remote
