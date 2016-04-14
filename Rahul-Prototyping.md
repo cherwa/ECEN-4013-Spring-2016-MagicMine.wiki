@@ -10,3 +10,6 @@ PCB Design for IR Receivers
 ![(Block)](http://i67.tinypic.com/33esrjc.jpg)
 Accelerometer Board with labeled pins
 
+![(Block)](http://i65.tinypic.com/ejahhh.jpg)
+Accelerometer operational with MCU
+
