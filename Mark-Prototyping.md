@@ -9,8 +9,8 @@ PCB Design for Regulators
 ![(Block)](http://i65.tinypic.com/oix7qb.jpg)
 
 # Casing
+Mine Case Closed               
 ![(Block)](http://i67.tinypic.com/30urc75.jpg)    
-Mine Case Closed
+Mine Case Open           
 ![(Block)](http://i68.tinypic.com/ev7t36.jpg)
-Mine Case Open
-![(Block)]()
+
