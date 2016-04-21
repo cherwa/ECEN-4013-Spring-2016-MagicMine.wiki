@@ -31,7 +31,7 @@
 [Prototyping](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Mark-Prototyping)
 
 # Integration
-[Integration I]                
+[Integration I](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Integration-1)                
 [Integration II]
 
 
