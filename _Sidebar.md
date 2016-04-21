@@ -32,6 +32,6 @@
 
 # Integration
 [Integration I](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Integration-1)                
-[Integration II]
+[Integration II](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Integration-2)
 
 
