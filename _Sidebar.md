@@ -6,6 +6,7 @@
 [Programming Flow Charts](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Program-Flowchart)    
 [Project Specifications](http://ecen4013.okstate.edu/docs/project2/sp2016/MagicMine.pdf)      
 [Team Contract](https://github.com/cherwa/ECEN-4013-Spring-2016-MagicMine/wiki/Team-Contract)      
+[Project Video]
 
 
 
