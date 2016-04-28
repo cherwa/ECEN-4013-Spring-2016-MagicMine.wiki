@@ -1,7 +1,7 @@
 #Block Diagrams
 
 ## Current Block Diagram
-http://i67.tinypic.com/2dlskmh.png
+![(Block)]((http://i67.tinypic.com/2dlskmh.png)
 
 
 
