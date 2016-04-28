@@ -22,4 +22,5 @@ Displaying various strengths of Blue
 PCB Layout for LED's on the Remote
 
 # PIR
+![(Block)](http://i63.tinypic.com/2mebqms.jpg)
 PCB Layout for PIR's
