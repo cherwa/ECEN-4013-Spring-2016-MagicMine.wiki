@@ -10,5 +10,7 @@ PCB Design for Remote MCU
 
 # Buttons
 ![(Block)](http://i63.tinypic.com/25zqo0m.png)
+PCB Design for Remote Buttons
 
-PCB Design for Remote Buttons and LED's
+![(Block)](http://i63.tinypic.com/30blq3t.jpg)
+Arrangement for Buttons
