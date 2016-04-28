@@ -20,7 +20,7 @@ Displaying various strengths of Blue
 
 # Remote LED
 Layout for LED's on the Remote
-![(Block)](http://i63.tinypic.com/30blq3t.jpg)
+![(Block)](http://i67.tinypic.com/r8ij35.jpg)
 
 # PIR
 ![(Block)](http://i63.tinypic.com/2mebqms.jpg)
