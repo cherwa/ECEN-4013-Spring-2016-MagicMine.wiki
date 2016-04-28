@@ -19,9 +19,9 @@ Displaying Red
 Displaying various strengths of Blue
 
 # Remote LED
-PCB Layout for LED's on the Remote
+Layout for LED's on the Remote
 ![(Block)](http://i63.tinypic.com/30blq3t.jpg)
 
 # PIR
 ![(Block)](http://i63.tinypic.com/2mebqms.jpg)
-PCB Layout for PIR's
+Four PIR's in series
