@@ -14,3 +14,5 @@ Mine Case Closed
 Mine Case Open           
 ![(Block)](http://i68.tinypic.com/ev7t36.jpg)
 
+1st Design for Remote Casing
+![(Block)](http://i67.tinypic.com/zxtcua.jpg)
